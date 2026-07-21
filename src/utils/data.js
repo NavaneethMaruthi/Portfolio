@@ -106,7 +106,7 @@ const RESUME_DATA = {
   /* ── EXPERIENCE ── */
   experience: [
     {
-      company: 'EVU ',
+      company: 'EVU Inc',
       role: 'Full Stack Developer Intern',
       location: 'Remote',
       period: 'June 2026 – Present',
