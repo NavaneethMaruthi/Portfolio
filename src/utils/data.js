@@ -29,7 +29,7 @@ const RESUME_DATA = {
   hero: {
     intro: 'Hi, I\'m',
     highlight: 'Navaneeth Maruthi',
-    subtitle: 'Software & Data Engineer with <strong>2+ years</strong> shipping production-grade web apps and data pipelines at Cognizant. Full-stack to cloud infrastructure — React, Node.js, Spark ETL, and serverless AWS architectures.',
+    subtitle: 'Software & Data Engineer with <strong>3+ years</strong> shipping production-grade web apps and data pipelines at Cognizant. Full-stack to cloud infrastructure — React, Node.js, Spark ETL, and serverless AWS architectures.',
     chips: [
       { label: 'Apache Spark',  type: 'purple' },
       { label: 'Snowflake',     type: 'purple' },
