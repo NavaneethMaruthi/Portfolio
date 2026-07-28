@@ -41,7 +41,7 @@ const RESUME_DATA = {
       { label: 'Kubernetes',    type: 'purple' },
     ],
    stats: [
-  { num: '3+',  label: 'Yrs Experience'  },
+  { num: '2+',  label: 'Yrs Experience'  },
   { num: '100+', label: 'Code Reviews Led' },
   { num: '40%',  label: 'Faster Config'   },
     ],
@@ -105,23 +105,7 @@ const RESUME_DATA = {
 
   /* ── EXPERIENCE ── */
   experience: [
-    {
-      company: 'EVU Inc',
-      role: 'Full Stack Developer Intern',
-      location: 'Remote',
-      period: 'June 2026 – Present',
-      dotStyle: 'default',
-      bullets: [
-        'Increased deadline visibility for time-critical projects by engineering a full-stack <strong>"Hero" dashboard feature</strong> — a React countdown/progress-bar UI backed by a Node.js scheduler — cutting missed-SLA risk on a strict <strong>3-hour</strong> turnaround window.',
-        'Expanded payout coverage from 1 to <strong>3 payment providers</strong> (Stripe, PayPal, Payoneer) across a <strong>6-option</strong> icon-based selector, by building provider-specific backend verification/return flows and a redesigned React payout UI.',
-        'Reduced unauthorized data exposure by scoping confidential project details to <strong>3 roles</strong> (owner, expert, admin) via a role-based access control system, hardened with <strong>Sentry</strong> monitoring and <strong>Express rate limiting</strong> against DDoS/brute-force traffic.',
-        'Cut signup steps to a <strong>2-step</strong> autofill flow by implementing end-to-end <strong>Google SSO</strong> with <strong>Firebase Admin SDK</strong> token verification and a refactored auth schema on the backend.',
-      ],
-      tech: ['React', 'Node.js', 'Express', 'Stripe', 'PayPal', 'Firebase', 'Google SSO', 'Sentry', 'RBAC'],
-      links: [
-    { label: '🔗 Live', url: 'https://unhire.com/' },
-  ],
-    },
+    
     {
       company: 'Cognizant',
       role: 'Junior Software Engineer',
