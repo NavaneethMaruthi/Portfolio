@@ -73,7 +73,7 @@ const photoHTML = `
 
             <div class="availability">
               <span class="availability-dot"></span>
-              Open to Co-op/Internship Opportunities
+              Open to Full Time Opportunities
             </div>
 
             <div class="stat-row">${statsHTML}</div>
