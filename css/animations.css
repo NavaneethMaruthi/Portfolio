@@ -1,0 +1,86 @@
+/* ============================================================
+   css/animations.css
+   All motion: hover feedback, state changes and the chart
+   bars growing in. Everything is switched off for people who
+   ask their system for reduced motion.
+============================================================ */
+
+/* ── Colour and border changes ── */
+.nav {
+  transition: border-color 0.2s;
+}
+.nav-link {
+  transition: color 0.15s;
+}
+.btn {
+  transition:
+    background 0.15s,
+    color 0.15s,
+    border-color 0.15s;
+}
+.field input,
+.field textarea {
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+
+/* ── Mobile menu icon turns into a cross ── */
+.nav-toggle span {
+  transition: transform 0.2s var(--ease);
+}
+
+/* ── Project cards lift towards their own colour ── */
+.pcard {
+  transition:
+    transform 0.2s var(--ease),
+    box-shadow 0.2s var(--ease);
+}
+.pcard:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 6px 6px 0 var(--c);
+}
+
+/* ── Arrows nudge forward on hover ── */
+.see-all .icon,
+.pcard-more .icon {
+  transition: transform 0.15s var(--ease);
+}
+.see-all:hover .icon,
+.pcard:hover .pcard-more .icon {
+  transform: translateX(3px);
+}
+
+/* ── Previous / next project links ── */
+.case-nav-link {
+  transition: transform 0.2s var(--ease);
+}
+.case-nav-link:hover {
+  transform: translateY(-2px);
+}
+
+/* ── Chart bars grow to their value once ── */
+.bar-fill {
+  animation: grow 0.9s var(--ease) both;
+}
+@keyframes grow {
+  from {
+    width: 0;
+  }
+}
+
+/* ── Reduced motion ── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+  .pcard:hover {
+    transform: none;
+  }
+}

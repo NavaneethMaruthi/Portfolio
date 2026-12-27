@@ -1,0 +1,170 @@
+/* ============================================================
+   css/responsive.css
+   Layout changes for smaller screens.
+     ≤ 1020px  tablets: single-column sections, vertical career line
+     ≤ 760px   phones:  menu button, stacked cards, tall Red Line map
+============================================================ */
+
+@media (max-width: 1020px) {
+  .home-hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 300px);
+  }
+  .proof-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .career {
+    grid-template-columns: 1fr;
+    padding: 0 0 0 14px;
+  }
+  .stop {
+    border-top: 0;
+    border-left: 5px solid var(--cobalt);
+    padding: 0 0 2rem 1.75rem;
+  }
+  .stop--next {
+    border-left: 5px dashed var(--rule);
+    padding-bottom: 0;
+  }
+  .stop-dot {
+    top: 0;
+    left: -14px;
+  }
+  .two-col,
+  .case-hero-grid,
+  .contact-cols {
+    grid-template-columns: 1fr;
+  }
+  .case-hero-art {
+    max-width: 520px;
+  }
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .metric:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .metric:nth-child(n + 3) {
+    border-top: 1px solid var(--rule);
+  }
+  .mini-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .nav-toggle {
+    display: flex;
+  }
+  .nav-inner {
+    gap: 0.5rem;
+  }
+  .nav-name {
+    display: none;
+  }
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    background: var(--paper);
+    border-bottom: 2px solid var(--ink);
+    padding: 0.5rem var(--gutter) 1.25rem;
+    display: none;
+  }
+  .nav-links.open {
+    display: flex;
+  }
+  .nav-link {
+    display: block;
+    padding: 0.85rem 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  .nav-link.active {
+    border-bottom-color: var(--rule);
+    color: var(--cobalt);
+  }
+  .nav-links-resume {
+    margin-top: 1rem;
+  }
+  .nav-links-resume .btn {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .home-hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .portrait {
+    order: -1;
+    justify-self: start;
+    max-width: 280px;
+    padding-bottom: 0;
+  }
+  .portrait::before {
+    inset: 1.25rem 0 auto 1.25rem;
+    aspect-ratio: 4 / 4.6;
+  }
+  .portrait-card {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    max-width: none;
+    margin: -1.75rem 0 0 1rem;
+  }
+  .hero-cta .btn {
+    flex: 1 1 12rem;
+  }
+  .proof-grid {
+    gap: 1.5rem 1rem;
+  }
+  .proof-val {
+    font-size: 1.55rem;
+  }
+
+  .pgrid,
+  .pcard--wide {
+    grid-template-columns: 1fr;
+  }
+  .pcard--wide .pcard-art {
+    border-right: 0;
+    border-bottom: 2px solid var(--ink);
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+  }
+
+  .redline--wide {
+    display: none;
+  }
+  .redline--tall {
+    display: block;
+  }
+  .bar-row {
+    grid-template-columns: 5.5rem minmax(0, 1fr) 3.6rem;
+    gap: 0.6rem;
+  }
+  .screens {
+    grid-template-columns: 1fr;
+  }
+  .case-nav-grid {
+    grid-template-columns: 1fr;
+  }
+  .job {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+    padding-left: 2rem;
+  }
+  .skills th {
+    width: 8rem;
+  }
+  .mini-grid {
+    grid-template-columns: 1fr;
+  }
+  .cta-actions .btn {
+    flex: 1 1 10rem;
+  }
+}

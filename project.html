@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Project, Navaneeth Maruthi</title>
+    <meta
+      name="description"
+      content="A case study by Navaneeth Maruthi: the problem, how he solved it, and what happened after it shipped."
+    />
+    <meta name="author" content="Navaneeth Maruthi" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="theme-color"
+      content="#f2f3ef"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#11161c"
+      media="(prefers-color-scheme: dark)"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="assets/favicon-16x16.png"
+    />
+    <link rel="shortcut icon" href="assets/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/apple-touch-icon.png"
+    />
+
+    <!-- Social previews need absolute URLs: change BASE if your site lives elsewhere -->
+    <meta property="og:title" content="Project, Navaneeth Maruthi" />
+    <meta
+      property="og:description"
+      content="A case study by Navaneeth Maruthi: the problem, how he solved it, and what happened after it shipped."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://navaneethmaruthi.github.io/Portfolio/project.html"
+    />
+    <meta
+      property="og:image"
+      content="https://navaneethmaruthi.github.io/Portfolio/assets/img/profile.jpg"
+    />
+    <meta name="twitter:card" content="summary" />
+
+    <!-- Apply the saved light/dark choice before first paint -->
+    <script>
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark')
+          document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Stylesheets (order matters) -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="project">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header id="site-header"></header>
+
+    <main id="main-content">
+      <!-- Rendered by src/sections/projects.js, using ?id= from the URL -->
+      <div id="project"></div>
+
+      <!-- Rendered by src/sections/contact.js -->
+      <div id="cta"></div>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <!-- SCRIPTS: data first, then main.js (shared helpers), then sections -->
+    <script src="src/utils/data.js"></script>
+    <script src="src/main.js"></script>
+    <script src="src/sections/hero.js"></script>
+    <script src="src/sections/experience.js"></script>
+    <script src="src/sections/projects.js"></script>
+    <script src="src/sections/about.js"></script>
+    <script src="src/sections/contact.js"></script>
+  </body>
+</html>
