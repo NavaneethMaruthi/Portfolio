@@ -1,62 +1,45 @@
 /* ============================================================
    src/sections/about.js
-   Renders the about section using data from RESUME_DATA.
-   Injects HTML into <section id="about">.
+   Experience page: education, skills and other highlights (#about).
 ============================================================ */
+
+/* global RESUME_DATA */
 
 (function renderAbout() {
   const section = document.getElementById('about');
   if (!section) return;
 
-  const { about } = RESUME_DATA;
+  const { education, skills, highlights } = RESUME_DATA;
 
-  /* ── Build paragraphs ── */
-  const parasHTML = about.paragraphs.map((p) => `<p>${p}</p>`).join('');
-
-  /* ── Build skills grid ── */
-  const skillsHTML = about.skills
-    .map(
-      (cat) => `
-        <div class="skill-cat">
-          <h4>${cat.category}</h4>
-          <div class="skill-tags">
-            ${cat.tags.map((tag) => `<span class="skill-tag">${tag}</span>`).join('')}
-          </div>
-        </div>`
-    )
-    .join('');
-
-  /* ── Build highlight cards ── */
-  const highlightsHTML = about.highlights
-    .map(
-      (h) => `
-        <div class="highlight-card reveal">
-          <div class="highlight-icon">${h.icon}</div>
-          <h4>${h.title}</h4>
-          <p>${h.desc}</p>
-        </div>`
-    )
-    .join('');
-
-  /* ── Full about HTML ── */
   section.innerHTML = `
-    <div class="section-inner">
-      <div class="section-tag">// who i am</div>
-      <h2 class="section-title">About <span>Me</span></h2>
-      <div class="section-line"></div>
-
-      <div class="about-grid reveal">
-
-        <!-- LEFT: Text + Skills -->
-        <div>
-          <div class="about-text">${parasHTML}</div>
-          <div class="skills-grid reveal-stagger">${skillsHTML}</div>
+    <section class="section section--tint" aria-labelledby="edu-title">
+      <div class="wrap two-col">
+        <h2 class="section-title" id="edu-title">Education</h2>
+        <div class="edu" id="${education.id}">
+          <p class="edu-school">${education.school}</p>
+          <p>${education.degree}, ${education.period.toLowerCase()}</p>
+          <p class="muted">${education.summary}</p>
         </div>
-
-        <!-- RIGHT: Highlight cards -->
-        <div class="about-highlights">${highlightsHTML}</div>
-
       </div>
-    </div>
-  `;
+    </section>
+
+    <section class="section" aria-labelledby="skills-title">
+      <div class="wrap two-col">
+        <h2 class="section-title" id="skills-title">Tools I work with</h2>
+        <div class="table-scroll">
+          <table class="skills"><tbody>
+            ${skills.map((s) => `<tr><th scope="row">${s.category}</th><td>${s.tags.join(', ')}</td></tr>`).join('')}
+          </tbody></table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush" aria-labelledby="also-title">
+      <div class="wrap two-col">
+        <h2 class="section-title" id="also-title">Also</h2>
+        <ul class="notes">
+          ${highlights.map((h) => `<li><p class="note-title">${h.title}</p><p>${h.desc}</p></li>`).join('')}
+        </ul>
+      </div>
+    </section>`;
 })();
