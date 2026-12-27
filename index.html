@@ -2,147 +2,134 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Navaneeth Maruthi, software and data engineer</title>
     <meta
       name="description"
-      content="Navaneeth Maruthi — Software & Data Engineer. MS CS at Northeastern."
+      content="Software and data engineer in Boston. Two years building production data pipelines at Cognizant, now finishing an MS in Computer Science at Northeastern. Open to full-time roles from 2027."
     />
     <meta name="author" content="Navaneeth Maruthi" />
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
-<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
-<link rel="shortcut icon" href="assets/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="theme-color"
+      content="#f2f3ef"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#11161c"
+      media="(prefers-color-scheme: dark)"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="assets/favicon-16x16.png"
+    />
+    <link rel="shortcut icon" href="assets/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/apple-touch-icon.png"
+    />
 
-   <!-- Open Graph -->
-<meta property="og:title" content="Navaneeth Maruthi " />
-<meta property="og:description" content="2+ years building scalable web apps and data pipelines. React, Node.js, Apache Spark, Snowflake, AWS. MS CS @ Northeastern." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://NavaneethMaruthi.github.io/navaneeth-portfolio/" />
-<meta property="og:image" content="assets/img/profile.jpg" />
+    <!-- Social previews need absolute URLs: change BASE if your site lives elsewhere -->
+    <meta
+      property="og:title"
+      content="Navaneeth Maruthi, software and data engineer"
+    />
+    <meta
+      property="og:description"
+      content="Software and data engineer in Boston. Two years building production data pipelines at Cognizant, now finishing an MS in Computer Science at Northeastern. Open to full-time roles from 2027."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://navaneethmaruthi.github.io/Portfolio/index.html"
+    />
+    <meta
+      property="og:image"
+      content="https://navaneethmaruthi.github.io/Portfolio/assets/img/profile.jpg"
+    />
+    <meta name="twitter:card" content="summary" />
 
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Navaneeth Maruthi " />
-<meta name="twitter:description" content="2+ years building scalable web apps and data pipelines. React, Node.js, Spark, AWS. MS CS @ Northeastern." />
-<meta name="twitter:image" content="assets/img/profile.jpg" />
+    <!-- Apply the saved light/dark choice before first paint -->
+    <script>
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark')
+          document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
 
-<!-- Additional SEO -->
-<meta name="keywords" content="Navaneeth Maruthi, Software Engineer, Data Engineer, Full Stack, React, Node.js, Apache Spark, Snowflake, AWS, Northeastern, Boston" />
-<meta name="robots" content="index, follow" />
-
-    <title>Navaneeth Maruthi </title>
-
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=JetBrains+Mono:wght@500&display=swap"
       rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     />
     <!-- Stylesheets (order matters) -->
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/animations.css" />
     <link rel="stylesheet" href="css/responsive.css" />
   </head>
-  <body>
-    <!-- ============================================================
-       CANVAS — particle background (drawn by main.js)
-  ============================================================ -->
-    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <body data-page="home">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header id="site-header"></header>
 
-    <!-- ============================================================
-       NAVIGATION
-  ============================================================ -->
-    <nav id="navbar" role="navigation" aria-label="Main navigation">
-      <div class="nav-inner">
-        <a href="#home" class="logo" aria-label="Go to top"
-          >nav<span>.</span>dev</a
-        >
-
-        <!-- Hamburger (mobile) -->
-        <button
-          class="nav-toggle"
-          id="nav-toggle"
-          aria-label="Toggle menu"
-          aria-expanded="false"
-        >
-          <span></span><span></span><span></span>
-        </button>
-
-        <ul class="nav-links" id="nav-links" role="list">
-          <li><a href="#home" class="nav-link">Home</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#experience" class="nav-link">Experience</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
-
-    <!-- ============================================================
-       MAIN CONTENT
-  ============================================================ -->
     <main id="main-content">
-      <!-- HERO -->
+      <!-- Rendered by src/sections/hero.js -->
       <section
         id="home"
-        class="section section--hero"
-        aria-label="Introduction"
-      >
-        <!-- Rendered by src/sections/hero.js -->
-      </section>
+        class="home-hero"
+        aria-labelledby="hero-title"
+      ></section>
+      <section
+        id="proof"
+        class="proof-band"
+        aria-label="Results at a glance"
+      ></section>
 
-      <!-- ABOUT -->
-      <section id="about" class="section section--alt" aria-label="About me">
-        <!-- Rendered by src/sections/about.js -->
-      </section>
+      <!-- Rendered by src/sections/experience.js -->
+      <section
+        id="experience-preview"
+        class="section"
+        aria-labelledby="exp-title"
+      ></section>
 
-      <!-- EXPERIENCE -->
-      <section id="experience" class="section" aria-label="Work experience">
-        <!-- Rendered by src/sections/experience.js -->
-      </section>
+      <!-- Rendered by src/sections/projects.js -->
+      <section
+        id="projects-preview"
+        class="section section--tint"
+        aria-labelledby="proj-title"
+      ></section>
 
-      <!-- PROJECTS -->
-      <section id="projects" class="section section--alt" aria-label="Projects">
-        <!-- Rendered by src/sections/projects.js -->
-      </section>
-
-      <!-- CONTACT -->
-      <section id="contact" class="section" aria-label="Contact">
-        <!-- Rendered by src/sections/contact.js -->
-      </section>
+      <!-- Rendered by src/sections/contact.js -->
+      <section
+        id="contact"
+        class="section contact"
+        aria-labelledby="contact-title"
+      ></section>
     </main>
 
-    <!-- ============================================================
-       FOOTER
-  ============================================================ -->
-    <footer id="footer" role="contentinfo">
-      <div class="footer-inner">
-        <p class="footer-logo">nav<span>.</span>dev</p>
-        <p>
-          Designed &amp; built by
-          <span class="accent">Navaneeth Maruthi</span> &mdash; MS CS @
-          Northeastern &mdash; Boston, MA
-        </p>
-        <p class="footer-sub">maruthi.n@northeastern.edu</p>
-        <p class="footer-copy">
-          &copy; <span id="footer-year"></span> Navaneeth Maruthi. All rights
-          reserved.
-        </p>
-      </div>
-    </footer>
+    <footer id="site-footer"></footer>
 
-    <!-- SCRIPTS -->
+    <!-- SCRIPTS: data first, then main.js (shared helpers), then sections -->
     <script src="src/utils/data.js"></script>
+    <script src="src/main.js"></script>
     <script src="src/sections/hero.js"></script>
-    <script src="src/sections/about.js"></script>
     <script src="src/sections/experience.js"></script>
     <script src="src/sections/projects.js"></script>
+    <script src="src/sections/about.js"></script>
     <script src="src/sections/contact.js"></script>
-    <script src="src/main.js"></script>
   </body>
 </html>
